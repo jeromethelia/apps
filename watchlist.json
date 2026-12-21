@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "series": [
     [
       "Blue Lights",
@@ -240,6 +240,102 @@
       "To check",
       "4",
       "A veteran detective investigates disappearances and complex criminal networks."
+    ],
+    [
+      "The Assembly",
+      "2025",
+      "UK",
+      "ITVX (UK)",
+      "4",
+      "Neurodivergent interviewers ask celebrities candid, unexpected questions. U.S. streaming not confirmed."
+    ],
+    [
+      "Maximum Pleasure Guaranteed",
+      "2026",
+      "US",
+      "Apple TV",
+      "4",
+      "A divorced mom gets tangled in blackmail, murder and youth soccer. With Tatiana Maslany."
+    ],
+    [
+      "It Gets Worse",
+      "2026",
+      "UK",
+      "Paramount+ with Showtime",
+      "4",
+      "Three directionless twenty-somethings cling to their friendship after being evicted from their flat."
+    ],
+    [
+      "The Diplomat",
+      "2023",
+      "US",
+      "Netflix",
+      "4",
+      "Keri Russell plays a U.S. ambassador juggling an international crisis and a complicated marriage."
+    ],
+    [
+      "Blue Planet III",
+      "2026",
+      "UK",
+      "AMC+ / BBC America",
+      "4",
+      "David Attenborough narrates a new ocean series. U.S. premiere announced for January 23, 2027."
+    ],
+    [
+      "Bait",
+      "2026",
+      "UK",
+      "Prime Video",
+      "4",
+      "Riz Ahmed plays a struggling actor whose big audition throws his life into chaos."
+    ],
+    [
+      "The Audacity",
+      "2026",
+      "US",
+      "AMC+ / AMC",
+      "4",
+      "A darkly comic Silicon Valley drama about tech executives and their pursuit of power."
+    ],
+    [
+      "This Is a Gardening Show",
+      "2026",
+      "US",
+      "Netflix",
+      "4",
+      "Zach Galifianakis brings his offbeat humor to a series about growing food."
+    ],
+    [
+      "Youth",
+      "2026",
+      "US",
+      "HBO Max",
+      "4",
+      "Sharon Horgan’s HBO comedy with Aran Murphy."
+    ],
+    [
+      "Small Prophets",
+      "2026",
+      "UK",
+      "Apple TV",
+      "4",
+      "Mackenzie Crook’s quirky comedy about a man who hopes to learn what happened to his missing partner by making tiny prophetic creatures."
+    ],
+    [
+      "Widow’s Bay",
+      "2026",
+      "US",
+      "Apple TV",
+      "4",
+      "Matthew Rhys plays a skeptical mayor trying to revive tourism on a seemingly cursed New England island."
+    ],
+    [
+      "Furious",
+      "2026",
+      "US",
+      "Hulu",
+      "4",
+      "An FBI agent hunts a calculating serial killer in Elizabeth Meriwether’s crime drama, starring Emmy Rossum and Lola Petticrew."
     ]
   ],
   "films": [
@@ -266,6 +362,22 @@
       "Prime / rental",
       "4",
       "A surreal comedy about a woman who returns as a vacuum cleaner."
+    ],
+    [
+      "Louis Theroux: Inside the Manosphere",
+      "2026",
+      "UK",
+      "Netflix",
+      "4",
+      "Louis Theroux meets influencers at the extreme end of the online manosphere."
+    ],
+    [
+      "The Zero Line: Inside Russia’s War",
+      "2026",
+      "UK",
+      "BBC Select",
+      "4",
+      "Russian frontline soldiers and civilians secretly record their experiences during Russia’s invasion of Ukraine."
     ]
   ],
   "returning": [
@@ -752,6 +864,47 @@
       "posterBackup": "https://flxt.tmsimg.com/assets/p14465985_b_v10_bd.jpg",
       "trailer": "https://www.youtube.com/watch?v=tM8TECB9GAk",
       "trailerLabel": "Official trailer"
+    },
+    "Louis Theroux: Inside the Manosphere": {
+      "imdbId": "tt39792948",
+      "imdbRating": 6.9,
+      "trailer": "https://www.youtube.com/watch?v=Ms23FeJWvKU"
+    },
+    "Maximum Pleasure Guaranteed": {
+      "imdbId": "tt35946742",
+      "imdbRating": 7.4,
+      "trailer": "https://www.youtube.com/watch?v=I28gOWOUpp8",
+      "trailerLabel": "Official teaser"
+    },
+    "It Gets Worse": {
+      "trailer": "https://www.paramountplus.com/shows/it-gets-worse/",
+      "trailerLabel": "Official trailer on Paramount+"
+    },
+    "The Diplomat": {
+      "trailer": "https://www.netflix.com/title/81288983",
+      "trailerLabel": "Trailers on Netflix"
+    },
+    "Bait": {
+      "trailer": "https://www.youtube.com/watch?v=QuETLSUkZ7w"
+    },
+    "The Audacity": {
+      "trailer": "https://www.amcglobalmedia.com/2026/02/17/amc-amc-release-new-dynamic-teaser-trailer-for-the-audacity-the-highly-anticipated-drama-from-emmy-award-winner-jonathan-glatzer/",
+      "trailerLabel": "Official teaser"
+    },
+    "This Is a Gardening Show": {
+      "trailer": "https://www.youtube.com/watch?v=32kQ9Niy7EA"
+    },
+    "Youth": {
+      "trailer": "https://www.youtube.com/watch?v=XwuDMSlErkk"
+    },
+    "Small Prophets": {
+      "trailer": "https://www.apple.com/tv-pr/news/2026/09/apple-tv-unveils-trailer-for-small-prophets-the-captivating-comedy-created-written-and-directed-by-bafta-award-winner-mackenzie-crook/"
+    },
+    "Widow’s Bay": {
+      "imdbId": "tt33332385",
+      "imdbRating": 8.1,
+      "trailer": "https://www.apple.com/tv-pr/originals/widows-bay/trailers-videos/",
+      "trailerLabel": "Official teaser"
     }
   }
 }
