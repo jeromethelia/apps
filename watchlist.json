@@ -868,43 +868,78 @@
     "Louis Theroux: Inside the Manosphere": {
       "imdbId": "tt39792948",
       "imdbRating": 6.9,
-      "trailer": "https://www.youtube.com/watch?v=Ms23FeJWvKU"
+      "trailer": "https://www.youtube.com/watch?v=Ms23FeJWvKU",
+      "poster": "https://shapes.inc/_next/image?q=75&url=https%3A%2F%2Fsxhodsrixg8meuri.public.blob.vercel-storage.com%2Ffandom-lore%2Fcharacters%2Flouis-theroux-inside-the-manosphere%2Ffandom-hero-e370db79dab5.jpg&w=1080",
+      "posterBackup": "https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSfRhQph93gGWpgf0YdUp6RHyDTIBmHmAtJ8Z8CMWFEN3HIDUfcGvKQlqRzl1bM-mIVNrmhAtGMJZFGNmMMQp9QK0ttKADK74D6kFUWJXDYvRegusoBE1LEK5KPJglfJRocKgk2HipWeyr4EdvPeLgXUHsbC5tJtQkHo958CXTeWF-eTvH2vJrelb2BSzRnKQA33QP5RRw.webp?r=861"
     },
     "Maximum Pleasure Guaranteed": {
       "imdbId": "tt35946742",
       "imdbRating": 7.4,
       "trailer": "https://www.youtube.com/watch?v=I28gOWOUpp8",
-      "trailerLabel": "Official teaser"
+      "trailerLabel": "Official teaser",
+      "poster": "https://image.tmdb.org/t/p/original/9mZlvYlGA4jblCvAvOpinrgn6hr.jpg",
+      "posterBackup": "https://is1-ssl.mzstatic.com/image/thumb/X6v_Cbb571UaAbZnIJvClw/1200x675.jpg"
     },
     "It Gets Worse": {
       "trailer": "https://www.paramountplus.com/shows/it-gets-worse/",
-      "trailerLabel": "Official trailer on Paramount+"
+      "trailerLabel": "Official trailer on Paramount+",
+      "poster": "https://cdn.taposapp.com/poster/600x900/pcrzVi329Hvvpx4sWyHZp8LHUgsRLrkHe38ba5J_st0.jpg",
+      "posterBackup": "https://assets-corporate.channel4.com/_flysystem/s3/styles/16_9_ratio/s3/2025-10/Medium_77519_S1_-%20Embargo%201200%20Wednesday%2015th%20Oct%20-%20It%20Gets%20Worse%20-%20First%20Look.jpg?h=fcf54cd4&itok=aS-inEua"
     },
     "The Diplomat": {
       "trailer": "https://www.netflix.com/title/81288983",
-      "trailerLabel": "Trailers on Netflix"
+      "trailerLabel": "Trailers on Netflix",
+      "poster": "https://image.tmdb.org/t/p/original/4BrDT8JQpLvGm6FGCyNxjATg7PD.jpg",
+      "posterBackup": "https://img.ddm.com.tw/2023/04/1682015457-3bb5833db39180b183aae1677110ac7f.jpg"
     },
     "Bait": {
-      "trailer": "https://www.youtube.com/watch?v=QuETLSUkZ7w"
+      "trailer": "https://www.youtube.com/watch?v=QuETLSUkZ7w",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjU4MzFlNTAtY2MyNi00ZGNlLThkN2YtNGJhZGI2N2Q1NTFjXkEyXkFqcGdeQWFyaWVlc3A%40._V1_.jpg",
+      "posterBackup": "https://assets.aboutamazon.com/dims4/default/eef57fd/2147483647/strip/true/crop/1600x900%2B0%2B0/resize/1320x743%21/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F00%2F31%2Fb97eff0344738e9cfad6931008da%2Fbait-key-art-inline.png"
     },
     "The Audacity": {
       "trailer": "https://www.amcglobalmedia.com/2026/02/17/amc-amc-release-new-dynamic-teaser-trailer-for-the-audacity-the-highly-anticipated-drama-from-emmy-award-winner-jonathan-glatzer/",
-      "trailerLabel": "Official teaser"
+      "trailerLabel": "Official teaser",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNzkxMjEtMzQ0MC00Zjc5LThkZjMtZmYyZjliMjdiNzg1XkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://images.cds.amcn.com/amcn/tve/AMC_TheAudacity_KA_Web_Desktop_Mobile_Swimlane_1280x720.jpg"
     },
     "This Is a Gardening Show": {
-      "trailer": "https://www.youtube.com/watch?v=32kQ9Niy7EA"
+      "trailer": "https://www.youtube.com/watch?v=32kQ9Niy7EA",
+      "poster": "https://static.next-episode.net/tv-shows-images/huge/this-is-a-gardening-show.jpg",
+      "posterBackup": "https://dnm.nflximg.net/api/v6/99PFSeD8sQZJBrGfVxGgWT8kG6s/AAAAQUa6PVz9xH9jwVzcE37TX1kAApAgbjFLzi7mkW3symvD49bI73DDVviwo_tFLmXJ4SLTnSSSt-WgIfY1n36CQNDFSC57BdgaIvdQYMIj4czPRr0x44Jy0nWPEAFhQMn6TRlEn6BTeovZLG53wOA3.png?r=1fe"
     },
     "Youth": {
-      "trailer": "https://www.youtube.com/watch?v=XwuDMSlErkk"
+      "trailer": "https://www.youtube.com/watch?v=XwuDMSlErkk",
+      "poster": "https://www.moviemeter.nl/series/images/cover/35000/35346.jpg",
+      "posterBackup": "https://static.wixstatic.com/media/d56877_d98f3b8df1e44e76bdf96c315d90119b~mv2.jpg/v1/fill/w_960%2Ch_541%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/d56877_d98f3b8df1e44e76bdf96c315d90119b~mv2.jpg"
     },
     "Small Prophets": {
-      "trailer": "https://www.apple.com/tv-pr/news/2026/09/apple-tv-unveils-trailer-for-small-prophets-the-captivating-comedy-created-written-and-directed-by-bafta-award-winner-mackenzie-crook/"
+      "trailer": "https://www.apple.com/tv-pr/news/2026/09/apple-tv-unveils-trailer-for-small-prophets-the-captivating-comedy-created-written-and-directed-by-bafta-award-winner-mackenzie-crook/",
+      "poster": "https://image.tmdb.org/t/p/original/A8oywSBV1X11dYaTew6S65nDDwA.jpg",
+      "posterBackup": "https://is1-ssl.mzstatic.com/image/thumb/XTYo3NnQt5ltyZJ3hmukBQ/1200x675.jpg"
     },
     "Widow’s Bay": {
       "imdbId": "tt33332385",
       "imdbRating": 8.1,
       "trailer": "https://www.apple.com/tv-pr/originals/widows-bay/trailers-videos/",
-      "trailerLabel": "Official teaser"
+      "trailerLabel": "Official teaser",
+      "poster": "https://image.tmdb.org/t/p/original/uaIC44NtUHcXnIZq00YvnCzG4ZZ.jpg",
+      "posterBackup": "https://is1-ssl.mzstatic.com/image/thumb/LEydkJcjLRMBrA1I375DgA/1200x675.jpg"
+    },
+    "The Assembly": {
+      "poster": "https://images.stv.tv/player/w1920xh1080/905329-the-assembly.jpeg",
+      "posterBackup": "https://thumbnails.simplestreamcdn.com/virginmedia/ondemand/series/6ab09cae-1aba-11f0-9225-020f80c0527e.jpg?lang=en&width=700"
+    },
+    "Blue Planet III": {
+      "poster": "https://cms.bbcearth.com/sites/default/files/2026-10/bbcs_bpiii_hero_iconic_no_tagline_digital_16x9_hd_1920x1080px_72dpi_rgb_aw_1.jpg"
+    },
+    "Furious": {
+      "poster": "https://cdn.moviefone.com/admin-uploads/highlights/images/furious-season-1-official-poster_1782495126.webp",
+      "posterBackup": "https://cdn.moviefone.com/admin-uploads/highlights/images/furious-season-1-official-poster-2_1782495252.webp"
+    },
+    "The Zero Line: Inside Russia’s War": {
+      "poster": "https://image.tmdb.org/t/p/original/85ABx0kPldbad3TQUbdEUUe50GD.jpg",
+      "posterBackup": "https://is1-ssl.mzstatic.com/image/thumb/KvIRorqMPMqrTU_tbf6WCQ/1200x675.jpg"
     }
   }
 }
