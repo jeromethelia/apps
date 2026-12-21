@@ -329,5 +329,428 @@
     "Deadloch (title to confirm)",
     "Dept. Q (abandoned)",
     "C.B. Strike (abandoned)"
-  ]
+  ],
+  "mediaChecked": "2026-12-20",
+  "media": {
+    "Blue Lights": {
+      "imdbId": "tt14466018",
+      "imdbRating": 8.2,
+      "poster": "https://image.tmdb.org/t/p/original/z9qRVHWDtOoO8CycRuGh1TrjDEK.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/M/MV5BNGUxZmM4OGEtMTVhYi00ZGIxLWI1NzktNmMxM2EwNzQ5NmYyXkEyXkFqcGc%40._V1_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=C2fifCku6IU",
+      "trailerLabel": "Official trailer"
+    },
+    "The Responder": {
+      "imdbId": "tt11899030",
+      "imdbRating": 7.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzYzMGYxZGItYWY0My00M2QzLWI5YzgtN2YwN2JhOGI4NDFkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "posterBackup": "https://europeanscreen.com/posters/the-responder.jpg",
+      "trailer": "https://www.youtube.com/watch?v=dutsjEpqkXs",
+      "trailerLabel": "Official trailer"
+    },
+    "Black Bird": {
+      "imdbId": "tt4301160",
+      "imdbRating": 8.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGQ5M2NmZDMtMjFlMS00ZThlLWJiYjctOTA1N2JlNGU1NTYzXkEyXkFqcGc%40._V1_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aH1FOkJys3Y",
+      "trailerLabel": "Official trailer"
+    },
+    "The Hunt for a Killer": {
+      "imdbId": "tt12693148",
+      "imdbRating": 7.4,
+      "poster": "https://images.amcsvod.io/22be8e5049682688_boxart.jpg?auto=compress&w=600",
+      "posterBackup": "https://m.media-amazon.com/images/S/pv-target-images/7b8f7d1a162505d70fdad7ed3cb105c510396710906dff67eda1de4602a5c06c.jpg",
+      "trailer": "https://www.youtube.com/watch?v=wnSpg0jOFQg",
+      "trailerLabel": "Official trailer"
+    },
+    "The Long Shadow": {
+      "imdbId": "tt13323596",
+      "imdbRating": 7.7,
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p25658911_b_v12_ag.jpg",
+      "posterBackup": "https://media.senscritique.com/media/000021600107/0/the_long_shadow.jpg",
+      "trailer": "https://www.youtube.com/watch?v=GS52nmsZ4O0",
+      "trailerLabel": "Official trailer"
+    },
+    "The North Water": {
+      "imdbId": "tt7660970",
+      "imdbRating": 7.6,
+      "poster": "https://image.tmdb.org/t/p/original/tRziawLDCC6QIPRRIKb2CZY00sg.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/M/MV5BZGZhOTA3YzAtOWE3My00OWI5LTgwZmUtYjM0ZWUwMzUyODUyXkEyXkFqcGc%40._V1_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=SGTnoP97fcA",
+      "trailerLabel": "Official trailer"
+    },
+    "Mr Inbetween": {
+      "imdbId": "tt7472896",
+      "imdbRating": 8.7,
+      "poster": "https://image.tmdb.org/t/p/original/1UAZUZoSCU1HPSbrKFMK4m7O9xs.jpg",
+      "trailer": "https://www.fxnetworks.com/shows/mr-inbetween/video-extras/video/635033a6c9e77c0001283ab7",
+      "trailerLabel": "Official trailer"
+    },
+    "Escape at Dannemora": {
+      "imdbId": "tt6866266",
+      "imdbRating": 7.9,
+      "poster": "https://www.impawards.com/tv/posters/escape_at_dannemora_xlg.jpg",
+      "trailer": "https://www.youtube.com/watch?v=MtV-qWIXD9w",
+      "trailerLabel": "Official teaser"
+    },
+    "Get Millie Black": {
+      "imdbId": "tt16369304",
+      "imdbRating": 6.6,
+      "poster": "https://substackcdn.com/image/fetch/%24s_%213R-8%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5688b939-3ee1-4ff5-84a9-3c208c5ef325_1000x1482.jpeg",
+      "trailer": "https://www.youtube.com/watch?v=T0wrsROQFbk",
+      "trailerLabel": "Official trailer"
+    },
+    "Show Me a Hero": {
+      "imdbId": "tt2492296",
+      "imdbRating": 7.9,
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11806038_b_v8_ab.jpg",
+      "posterBackup": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/44edf028584309.55c821abebe6d.jpg",
+      "trailer": "https://www.youtube.com/watch?v=0FPIflcWIOk",
+      "trailerLabel": "Official trailer"
+    },
+    "We Own This City": {
+      "imdbId": "tt14192504",
+      "imdbRating": 7.6,
+      "poster": "https://flxt.tmsimg.com/assets/p21660048_b_v13_ac.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Ig9BcW7gXvE",
+      "trailerLabel": "Official trailer"
+    },
+    "The Plot Against America": {
+      "imdbId": "tt9308346",
+      "imdbRating": 7.3,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/ca0a81145633e919d15adb10629094b8533ac310c697abaa371d6a7ddab6e047.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/S/pv-target-images/6bd31c01fbfcb93c4acfb8067b85603df25e7196eb74bb3c772320bf10d60874._UR2000%2C3000_CLs%7C2000%2C3000%7C/G/bundle/BottomRightCardGradient2x3.png%2C/G/01/digital/video/merch/subs/benefit-id/g-l/hbomaxus/logos/channels-logo-white-stacked.png%7C0%2C0%2C2000%2C3000%2B0%2C0%2C2000%2C3000%2B1754%2C2798%2C159%2C115_kvf5dac2982c70c457de7e22fc098a329b_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=RwMwrft7So8",
+      "trailerLabel": "Official trailer"
+    },
+    "The English": {
+      "imdbId": "tt11771270",
+      "imdbRating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/original/ij8fcZztnpyN6ooC1v1NSoGe22n.jpg",
+      "posterBackup": "https://cdn.kinocheck.com/i/iurov3z354.jpg",
+      "trailer": "https://www.youtube.com/watch?v=DmcsV8_BefI",
+      "trailerLabel": "Official trailer"
+    },
+    "The Breakthrough": {
+      "imdbId": "tt23221806",
+      "imdbRating": 7.1,
+      "poster": "https://es.web.img3.acsta.net/img/22/bd/22bdd3086099819ae953db2e8e8ab03d.jpg",
+      "posterBackup": "https://artworks.thetvdb.com/banners/v4/season/2052153/posters/67a167981e9a4.jpg",
+      "trailer": "https://www.youtube.com/watch?v=GrZiLGpJUww",
+      "trailerLabel": "Official preview"
+    },
+    "The Chestnut Man": {
+      "imdbId": "tt10834220",
+      "imdbRating": 7.6,
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p20563700_b_v10_aa.jpg",
+      "posterBackup": "https://www.karookeen.com/utility/posters/shows/tt10834220.jpg",
+      "trailer": "https://www.youtube.com/watch?v=LE0jZnMuAQE",
+      "trailerLabel": "Official trailer"
+    },
+    "The Tourist": {
+      "imdbId": "tt11847842",
+      "imdbRating": 7.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjMyNmFiMmItZWM5Mi00YTQ1LTk0NjQtNGNjZGM5MjlkNTQ0XkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://image.tmdb.org/t/p/original/5vrZ80IYCZDv0MkiPq6SQCvWFmc.jpg",
+      "trailer": "https://www.youtube.com/watch?v=5v8Irawoe8E",
+      "trailerLabel": "Official trailer"
+    },
+    "Dopesick": {
+      "imdbId": "tt9174558",
+      "imdbRating": 8.6,
+      "poster": "https://image.tmdb.org/t/p/original/mXAEpPWlzCCJ61KmsB71wOQxeUV.jpg",
+      "posterBackup": "https://image.tmdb.org/t/p/original/sldYsriuwP8idISP1OIULCfnvTO.jpg",
+      "trailer": "https://www.imdb.com/video/vi1690092313/",
+      "trailerLabel": "Official trailer"
+    },
+    "Time": {
+      "imdbId": "tt13138834",
+      "imdbRating": 8.2,
+      "poster": "https://image.tmdb.org/t/p/original/guY2spSYuaAQuaYLviiIl70wSyN.jpg",
+      "trailer": "https://www.youtube.com/watch?v=_YQ7_yIVtbU",
+      "trailerLabel": "Official trailer"
+    },
+    "The Sixth Commandment": {
+      "imdbId": "tt20916306",
+      "imdbRating": 7.7,
+      "poster": "https://images.justwatch.com/poster/306868153/s718/temporada-1.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/S/pv-target-images/c3bf42e98338817143c82ae8e5b75f863eb5914be29acdf1a3e338b1973fcae7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=NyF66TJZzWE",
+      "trailerLabel": "Official trailer"
+    },
+    "River": {
+      "imdbId": "tt4258440",
+      "imdbRating": 7.9,
+      "poster": "https://image.tmdb.org/t/p/original/3vtnKgMsMsKhFGqYc16RaUEqKKz.jpg",
+      "posterBackup": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p12200926_b_v8_aa.jpg",
+      "trailer": "https://www.youtube.com/watch?v=CCNvhd-MfH4",
+      "trailerLabel": "Official trailer"
+    },
+    "The Victim": {
+      "imdbId": "tt8178650",
+      "imdbRating": 7.6,
+      "poster": "https://image.tmdb.org/t/p/original/eHwrb98JpHoL4hUwVqwcRDzDIb8.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/M/MV5BYzA3M2M3YzMtY2NjOS00MTkzLWE4ODktZjY1MzM1ZDhhMzUwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=7U_kgfefJu8",
+      "trailerLabel": "Official trailer"
+    },
+    "The Secret": {
+      "imdbId": "tt5116280",
+      "imdbRating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/original/vz3ZIlSGJ2dClkgKXhpRAsz54t2.jpg",
+      "posterBackup": "https://m.media-amazon.com/images/M/MV5BMThlNDAwYzUtNzBhMS00OTNmLWE1ZWItNGViZTQ4OTE3NDFkXkEyXkFqcGc%40._V1_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=rVOX4PGYn_I",
+      "trailerLabel": "Official trailer"
+    },
+    "The Capture": {
+      "imdbId": "tt8201186",
+      "imdbRating": 8,
+      "poster": "https://image.tmdb.org/t/p/original/hNam3Jcp9GMGQq0YOlqJU4thBC9.jpg",
+      "posterBackup": "https://image.tmdb.org/t/p/original/dzCVlDYVLLP19NisdH90RxOQuqr.jpg",
+      "trailer": "https://www.youtube.com/watch?v=b-D2I5tE898",
+      "trailerLabel": "Official trailer"
+    },
+    "A Spy Among Friends": {
+      "imdbId": "tt15565872",
+      "imdbRating": 7.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDY1MDAyNmItZWEwMi00OTQ2LTk3MGUtZTM5MDAwYmZmMWEwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "posterBackup": "https://substackcdn.com/image/fetch/%24s_%21vMiv%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1501ee51-9802-4dd2-b3a9-7e4a47989c3b_720x1080.jpeg",
+      "trailer": "https://www.youtube.com/watch?v=ooBqpp98gpM",
+      "trailerLabel": "Official trailer"
+    },
+    "The Virtues": {
+      "imdbId": "tt7186126",
+      "imdbRating": 8.1,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5c9d4da9b9144930c0648919/1570606998290-DRJBEOI7HF9F1BNL99X2/The%2BVirtues.jpg?format=1500w",
+      "posterBackup": "https://images.cinobo.com/i/mseven/v/8f1226ad-2d65-4e44-9ec3-3ae600938a49.jpg?height=736&quality=80&width=500",
+      "trailer": "https://www.youtube.com/watch?v=DOons8oVsmE",
+      "trailerLabel": "Official trailer"
+    },
+    "The Gallows Pole": {
+      "imdbId": "tt14676562",
+      "imdbRating": 6.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2FhZTg3N2MtNDk0OC00OWU0LWI2NWYtZjU0ZWM5NWNkZWFjXkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://pics.filmaffinity.com/the_gallows_pole-338064700-large.jpg",
+      "trailer": "https://www.youtube.com/watch?v=j_oB2Guusk8",
+      "trailerLabel": "Official trailer"
+    },
+    "The Shadow Line": {
+      "imdbId": "tt1701920",
+      "imdbRating": 7.9,
+      "poster": "https://serialsandgames.wordpress.com/wp-content/uploads/2013/09/shadowlineposter.jpg",
+      "posterBackup": "https://media.senscritique.com/media/000023277080/0/the_shadow_line.jpg",
+      "trailer": "https://www.youtube.com/watch?v=RBhD8QhXce8",
+      "trailerLabel": "Official promo"
+    },
+    "The Honourable Woman": {
+      "imdbId": "tt3021686",
+      "imdbRating": 7.9,
+      "poster": "https://artworks.thetvdb.com/banners/seasons/272318-1.jpg",
+      "posterBackup": "https://pictures.betaseries.com/fonds/poster/272318.jpg",
+      "trailer": "https://www.youtube.com/watch?v=0U5e09snTbw",
+      "trailerLabel": "Official preview"
+    },
+    "The Missing": {
+      "imdbId": "tt3877200",
+      "imdbRating": 8.1,
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11372125_b_v13_ae.jpg",
+      "trailer": "https://www.youtube.com/watch?v=gNfombDw5xA",
+      "trailerLabel": "Official trailer"
+    },
+    "Baptiste": {
+      "imdbId": "tt8259142",
+      "imdbRating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/original/x1s9vcuVWw6QAJtw0KxWDW4vwcC.jpg",
+      "posterBackup": "https://images.squarespace-cdn.com/content/v1/5bd98e43af2096a3985a1f5f/1550072995007-MTZU81KGU6APQR0XKXST/BAPTISTE_poster.jpg",
+      "trailer": "https://www.pbs.org/wgbh/masterpiece/clips/baptiste-s1-official-preview/",
+      "trailerLabel": "Official preview"
+    },
+    "Nouvelle Vague": {
+      "imdbId": "tt31688586",
+      "imdbRating": 7.3,
+      "poster": "https://www.impawards.com/intl/france/2025/posters/nouvelle_vague_ver2_xlg.jpg",
+      "posterBackup": "https://www.impawards.com/intl/france/2025/posters/nouvelle_vague_ver3_xxlg.jpg",
+      "trailer": "https://www.youtube.com/watch?v=UufRzKVFseg",
+      "trailerLabel": "Official trailer"
+    },
+    "Grand Tour": {
+      "imdbId": "tt27180099",
+      "imdbRating": 6.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGE3ZThiZTMtYTg2ZS00NDIzLWJiOWItZGQ2YjVjNjllY2YwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "posterBackup": "https://assets.filmladder.nl/uploads/depot_image/asset/001/055/621/1055621/medium_f72c9eb3e6c59e32.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Lz0j-5OSiIg",
+      "trailerLabel": "Official trailer"
+    },
+    "A Useful Ghost": {
+      "imdbId": "tt22530226",
+      "imdbRating": 6.7,
+      "poster": "https://catalog.cinema-api.com/cf/images/ncg-images/80e6ff359d1c41738e015842dc58f6e0.jpg?version=C1F158E4026AC954DFFC0EA60F0C5C20",
+      "posterBackup": "https://media.nationthailand.com/uploads/images/contents/w1024/2025/11/hz7aQc9IQfWrYJc88Rbn.webp?x-image-process=style%2Flg-webp",
+      "trailer": "https://www.youtube.com/watch?v=rh0aOKhssKU",
+      "trailerLabel": "Official trailer"
+    },
+    "Slow Horses": {
+      "imdbId": "tt5875444",
+      "imdbRating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/original/rksZmdi2SV1cQ06dzddf0j8fzPe.jpg",
+      "posterBackup": "https://media.kg-portal.ru/tv/s/slowhorses/posters/slowhorses_4o.jpg",
+      "trailer": "https://www.youtube.com/watch?v=O9ZJChzPn0U",
+      "trailerLabel": "Official trailer"
+    },
+    "Black Doves": {
+      "imdbId": "tt27995113",
+      "imdbRating": 7.2,
+      "poster": "https://resizing.flixster.com/_RuWABjykFbfpKUMG8oWg7CISwQ%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vZDllZDY4Y2EtNjM4OS00ZDJkLWFlMzktNTdhODU2NDRlM2YyLmpwZw%3D%3D",
+      "trailer": "https://www.youtube.com/watch?v=1R0d2jW7a-I",
+      "trailerLabel": "Official trailer"
+    },
+    "Deadloch": {
+      "imdbId": "tt14671678",
+      "imdbRating": 7.5,
+      "poster": "https://images.justwatch.com/poster/306310416/s718/deadloch.jpg",
+      "posterBackup": "https://images.justwatch.com/poster/345545081/s718/deadloch.jpg",
+      "trailer": "https://www.youtube.com/watch?v=dSUjgUjicME",
+      "trailerLabel": "Official trailer"
+    },
+    "The Lowdown": {
+      "imdbId": "tt31289994",
+      "imdbRating": 7.3,
+      "poster": "https://www.impawards.com/tv/posters/lowdown_ver2.jpg",
+      "posterBackup": "https://myhotposters.com/cdn/shop/files/mL7929_1024x1024.jpg?v=1758906583",
+      "trailer": "https://www.youtube.com/watch?v=cE9bq37W3Qo",
+      "trailerLabel": "Official trailer"
+    },
+    "Unforgotten": {
+      "imdbId": "tt4192812",
+      "imdbRating": 8.4,
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p12167263_b_v13_ah.jpg",
+      "posterBackup": "https://fr.web.img5.acsta.net/img/9c/08/9c08f447f7b91ec95bfc8aaba1d102b4.jpg",
+      "trailer": "https://www.youtube.com/watch?v=8oX_WsLS7sQ",
+      "trailerLabel": "Official trailer"
+    },
+    "Down Cemetery Road": {
+      "imdbId": "tt32132630",
+      "imdbRating": 7,
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/449071/posters/690625a3d2a45.jpg",
+      "posterBackup": "https://cdn.bingebase.com/tv_shows/604/posters/pjmQbrJ3FesJobbqCnUwBCtfcvH.webp",
+      "trailer": "https://www.youtube.com/watch?v=0unUwpCfRg0",
+      "trailerLabel": "Official trailer"
+    },
+    "Landscapers": {
+      "imdbId": "tt11471892",
+      "imdbRating": 7,
+      "poster": "https://media2.firstshowing.net/firstshowing/img12/landscapersPostermainimagebig5991.jpg",
+      "posterBackup": "https://images.squarespace-cdn.com/content/5f40127bb937f302851757d7/1638557272081-JP6EMBTG1TGP07SHNENA/Nicky_Hamilton_Sky_Landscapers_r4.jpg?content-type=image%2Fjpeg",
+      "trailer": "https://www.youtube.com/watch?v=WYSpdaYTW1Y",
+      "trailerLabel": "Official trailer"
+    },
+    "Le Bureau des légendes": {
+      "imdbId": "tt4063800",
+      "imdbRating": 8.7,
+      "poster": "https://image.tmdb.org/t/p/original/fDtLK39lAPBTi6K2PxknlILlyV6.jpg",
+      "posterBackup": "https://images.fanart.tv/fanart/le-bureau-des-legendes-57358c2f6a1ea.jpg",
+      "trailer": "https://www.canalplus.com/series/le-bureau-des-legendes/h/4847919_50001/bandes-annonces",
+      "trailerLabel": "Official trailers"
+    },
+    "Chernobyl": {
+      "imdbId": "tt7366338",
+      "imdbRating": 9.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzJkOWMwY2QtZDQ3YS00YzA4LWFjZDYtMWMwYzA4YTU3ODUyXkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://pics.filmaffinity.com/chernobyl-954795032-large.jpg",
+      "trailer": "https://www.youtube.com/watch?v=s9APLXM9Ei8",
+      "trailerLabel": "Official trailer"
+    },
+    "The Night Of": {
+      "imdbId": "tt2401256",
+      "imdbRating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/original/oQjZWT4BNbYXrnQO7AVJj26J3Sf.jpg",
+      "posterBackup": "https://image.tmdb.org/t/p/original/4j355xIV2dHi3jjFmoaCI0ayNO8.jpg",
+      "trailer": "https://www.youtube.com/watch?v=556N5vojtp0",
+      "trailerLabel": "Official trailer"
+    },
+    "Mare of Easttown": {
+      "imdbId": "tt10155688",
+      "imdbRating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/original/4lG8NmhA6AyFU2xQZ9KxUTZEhq5.jpg",
+      "posterBackup": "https://wallpapers.com/images/high/mare-of-easttown-hbo-original-mnng11k0trrt2zo2.jpg",
+      "trailer": "https://www.youtube.com/watch?v=4RlNphEuTAk",
+      "trailerLabel": "Official trailer"
+    },
+    "The Investigation": {
+      "imdbId": "tt9112152",
+      "imdbRating": 7.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTkxMjNhNTgtNzA4YS00NzU4LTlhMTktY2ZmNWM2NTY1N2E4XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "trailer": "https://www.youtube.com/watch?v=q7Sb0eMaSNs",
+      "trailerLabel": "Official trailer"
+    },
+    "Happy Valley": {
+      "imdbId": "tt3428912",
+      "imdbRating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/original/dNQLjo8T8ffuyDjmJLMFieW3MY2.jpg",
+      "posterBackup": "https://www.dramaqueen.com.tw/images/video_poster/2019/201905291659562603fef755374530d1d85b9d9c56e9937db4.jpg",
+      "trailer": "https://www.youtube.com/watch?v=TXdBMaocR_E",
+      "trailerLabel": "Official trailer"
+    },
+    "Broadchurch": {
+      "imdbId": "tt2249364",
+      "imdbRating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BODUwNGZhMjAtNzE2Zi00NTNlLWFlMGMtNzA5YjI5MmQwZDA1XkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://www.crunched.it/images/img_crunched/_vedere/broadchurch/Broadchurch_03.jpg",
+      "trailer": "https://www.youtube.com/watch?v=F3091Op-UaQ",
+      "trailerLabel": "Official trailer"
+    },
+    "The Fall": {
+      "imdbId": "tt2294189",
+      "imdbRating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/original/aO2hkSSBZNsRS3hpWVCj8wRI5yP.jpg",
+      "trailer": "https://www.youtube.com/watch?v=dyFrBC1rAcg",
+      "trailerLabel": "Official trailer"
+    },
+    "The Killing": {
+      "imdbId": "tt0826760",
+      "imdbRating": 8.4,
+      "poster": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/55/c7277f2c752ff16a81a41a7688e2513b_original.jpeg?t=1636102095",
+      "trailer": "https://www.youtube.com/watch?v=HHRNtiKrC44",
+      "trailerLabel": "Official trailer"
+    },
+    "The Bridge": {
+      "imdbId": "tt1733785",
+      "imdbRating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDNmZjE4ZjEtYjgyNi00Zjk0LWFhZWYtYThiZjBjZmFjNTNmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "posterBackup": "https://images.fanart.tv/fanart/the-bridge-2011-5341a53c7acf0.jpg",
+      "trailer": "https://www.youtube.com/watch?v=fwc5XLFmYtA",
+      "trailerLabel": "Official trailer"
+    },
+    "Trapped": {
+      "imdbId": "tt3561180",
+      "imdbRating": 8,
+      "poster": "https://fr.web.img5.acsta.net/pictures/19/03/25/09/41/4208502.jpg",
+      "posterBackup": "https://flxt.tmsimg.com/assets/p12474351_b_v8_ad.jpg",
+      "trailer": "https://www.youtube.com/watch?v=F2NpcxhECnM",
+      "trailerLabel": "Official trailer"
+    },
+    "Entrapped": {
+      "imdbId": "tt21964626",
+      "imdbRating": 7,
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/427273/posters/638dad3cbbfd1.jpg",
+      "trailer": "https://www.youtube.com/watch?v=EMy96Ipvpq0",
+      "trailerLabel": "Official trailer"
+    },
+    "Dept. Q": {
+      "imdbId": "tt27995114",
+      "imdbRating": 8.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjVmMjA4MGMtZGJiOS00NmRlLTkwNTgtMjFiNzIzZTUyZmU1XkEyXkFqcGc%40._V1_.jpg",
+      "posterBackup": "https://artworks.thetvdb.com/banners/v4/series/445802/posters/6838345537665.jpg",
+      "trailer": "https://www.youtube.com/watch?v=72hK6FUmm8o",
+      "trailerLabel": "Official trailer"
+    },
+    "C.B. Strike": {
+      "imdbId": "tt4276618",
+      "imdbRating": 7.9,
+      "poster": "https://artworks.thetvdb.com/banners/series/319742/posters/5f38376ea0367.jpg",
+      "posterBackup": "https://flxt.tmsimg.com/assets/p14465985_b_v10_bd.jpg",
+      "trailer": "https://www.youtube.com/watch?v=tM8TECB9GAk",
+      "trailerLabel": "Official trailer"
+    }
+  }
 }
