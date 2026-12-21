@@ -463,9 +463,10 @@
     "Black Bird": {
       "imdbId": "tt4301160",
       "imdbRating": 8.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGQ5M2NmZDMtMjFlMS00ZThlLWJiYjctOTA1N2JlNGU1NTYzXkEyXkFqcGc%40._V1_.jpg",
+      "poster": "https://new.static.tv.nu/160311964?forceFit=0&height=1600&quality=50&width=1600",
       "trailer": "https://www.youtube.com/watch?v=aH1FOkJys3Y",
-      "trailerLabel": "Official trailer"
+      "trailerLabel": "Official trailer",
+      "posterBackup": "https://i.pinimg.com/736x/9a/6a/15/9a6a150feaa83e3a89b60c53ff6a43b6.jpg"
     },
     "The Hunt for a Killer": {
       "imdbId": "tt12693148",
@@ -486,17 +487,18 @@
     "The North Water": {
       "imdbId": "tt7660970",
       "imdbRating": 7.6,
-      "poster": "https://image.tmdb.org/t/p/original/tRziawLDCC6QIPRRIKb2CZY00sg.jpg",
-      "posterBackup": "https://m.media-amazon.com/images/M/MV5BZGZhOTA3YzAtOWE3My00OWI5LTgwZmUtYjM0ZWUwMzUyODUyXkEyXkFqcGc%40._V1_.jpg",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/338/845592.jpg",
+      "posterBackup": "https://cdn.kinocheck.com/i/w%3D325/s14y7oflrk.jpg",
       "trailer": "https://www.youtube.com/watch?v=SGTnoP97fcA",
       "trailerLabel": "Official trailer"
     },
     "Mr Inbetween": {
       "imdbId": "tt7472896",
       "imdbRating": 8.7,
-      "poster": "https://image.tmdb.org/t/p/original/1UAZUZoSCU1HPSbrKFMK4m7O9xs.jpg",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/67b307d33b2ec2fabca87605bb677bd4fc7fe075f3906eed630260b13937780a.jpg",
       "trailer": "https://www.fxnetworks.com/shows/mr-inbetween/video-extras/video/635033a6c9e77c0001283ab7",
-      "trailerLabel": "Official trailer"
+      "trailerLabel": "Official trailer",
+      "posterBackup": "https://cdn1.edgedatg.com/aws/v2/fxnow/MrInbetween/showimages/3942caf5b08c080e1d527c9bbaf17653/1600x900-Q90_3942caf5b08c080e1d527c9bbaf17653.jpg"
     },
     "Escape at Dannemora": {
       "imdbId": "tt6866266",
@@ -509,9 +511,10 @@
     "Get Millie Black": {
       "imdbId": "tt16369304",
       "imdbRating": 6.6,
-      "poster": "https://substackcdn.com/image/fetch/%24s_%213R-8%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5688b939-3ee1-4ff5-84a9-3c208c5ef325_1000x1482.jpeg",
+      "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p28440358_b_v13_ab.jpg",
       "trailer": "https://www.youtube.com/watch?v=T0wrsROQFbk",
-      "trailerLabel": "Official trailer"
+      "trailerLabel": "Official trailer",
+      "posterBackup": "https://m.media-amazon.com/images/S/pv-target-images/0623a0e46c259b1532ee0d0e8d51e688f24197ca6f2f026100cc0352dacccc6a.jpg"
     },
     "Show Me a Hero": {
       "imdbId": "tt2492296",
@@ -524,9 +527,10 @@
     "We Own This City": {
       "imdbId": "tt14192504",
       "imdbRating": 7.6,
-      "poster": "https://flxt.tmsimg.com/assets/p21660048_b_v13_ac.jpg",
+      "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/8c/52/ca/8c52ca1d-68ee-6133-b9e3-5c6b9b9e6b10/pr_source.jpg/1200x675.jpg",
       "trailer": "https://www.youtube.com/watch?v=Ig9BcW7gXvE",
-      "trailerLabel": "Official trailer"
+      "trailerLabel": "Official trailer",
+      "posterBackup": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/1299151/season_c/TxoQisvcBqfYyNwzneiH3XxJPg1Eq3M2S3qalC1T.jpg"
     },
     "The Plot Against America": {
       "imdbId": "tt9308346",
@@ -579,9 +583,10 @@
     "Time": {
       "imdbId": "tt13138834",
       "imdbRating": 8.2,
-      "poster": "https://image.tmdb.org/t/p/original/guY2spSYuaAQuaYLviiIl70wSyN.jpg",
+      "poster": "https://metadata-static.plex.tv/0/gracenote/0137743e42f6645a4d42ea6ab8347a50.jpg",
       "trailer": "https://www.youtube.com/watch?v=_YQ7_yIVtbU",
-      "trailerLabel": "Official trailer"
+      "trailerLabel": "Official trailer",
+      "posterBackup": "https://www.moviemeter.nl/series/images/cover/20000/20594.jpg?cb=1624526411"
     },
     "The Sixth Commandment": {
       "imdbId": "tt20916306",
@@ -869,8 +874,8 @@
       "imdbId": "tt39792948",
       "imdbRating": 6.9,
       "trailer": "https://www.youtube.com/watch?v=Ms23FeJWvKU",
-      "poster": "https://shapes.inc/_next/image?q=75&url=https%3A%2F%2Fsxhodsrixg8meuri.public.blob.vercel-storage.com%2Ffandom-lore%2Fcharacters%2Flouis-theroux-inside-the-manosphere%2Ffandom-hero-e370db79dab5.jpg&w=1080",
-      "posterBackup": "https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSfRhQph93gGWpgf0YdUp6RHyDTIBmHmAtJ8Z8CMWFEN3HIDUfcGvKQlqRzl1bM-mIVNrmhAtGMJZFGNmMMQp9QK0ttKADK74D6kFUWJXDYvRegusoBE1LEK5KPJglfJRocKgk2HipWeyr4EdvPeLgXUHsbC5tJtQkHo958CXTeWF-eTvH2vJrelb2BSzRnKQA33QP5RRw.webp?r=861"
+      "poster": "https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSfRhQph93gGWpgf0YdUp6RHyDTIBmHmAtJ8Z8CMWFEN3HIDUfcGvKQlqRzl1bM-mIVNrmhAtGMJZFGNmMMQp9QK0ttKADK74D6kFUWJXDYvRegusoBE1LEK5KPJglfJRocKgk2HipWeyr4EdvPeLgXUHsbC5tJtQkHo958CXTeWF-eTvH2vJrelb2BSzRnKQA33QP5RRw.webp?r=861",
+      "posterBackup": "https://shapes.inc/_next/image?q=75&url=https%3A%2F%2Fsxhodsrixg8meuri.public.blob.vercel-storage.com%2Ffandom-lore%2Fcharacters%2Flouis-theroux-inside-the-manosphere%2Ffandom-hero-e370db79dab5.jpg&w=1080"
     },
     "Maximum Pleasure Guaranteed": {
       "imdbId": "tt35946742",
@@ -934,8 +939,8 @@
       "poster": "https://cms.bbcearth.com/sites/default/files/2026-10/bbcs_bpiii_hero_iconic_no_tagline_digital_16x9_hd_1920x1080px_72dpi_rgb_aw_1.jpg"
     },
     "Furious": {
-      "poster": "https://cdn.moviefone.com/admin-uploads/highlights/images/furious-season-1-official-poster_1782495126.webp",
-      "posterBackup": "https://cdn.moviefone.com/admin-uploads/highlights/images/furious-season-1-official-poster-2_1782495252.webp"
+      "poster": "https://img4.hulu.com/user/v3/artwork/5d4924b7-1cde-47c3-8852-f30bdd7fe979?base_image=019f47c6-e7ba-7fce-8bc5-e30409b55192&base_image_bucket_name=image_manager&format=webp&operations=%5B%7B%22gradient_vector%22%3A%22%280%2C0%2C0%2C0.5%29%7C%280%2C0%2C0%2C0%29%7C%280%2C600%29%7C%280%2C240%29%22%7D%2C%7B%22overlay%22%3A%7B%22position%22%3A%22SouthEast%7C%2830%2C30%29%22%2C%22operations%22%3A%5B%7B%22image%22%3A%22image_manager%7Cfe4f02cd-31fd-4b04-9381-55593cc97e3b%22%7D%2C%7B%22resize%22%3A%22204x204%7Cmax%22%7D%2C%7B%22extent%22%3A%22204x204%22%7D%5D%7D%7D%2C%5D&size=1200x630",
+      "posterBackup": "https://press.hulu.com/storage/uploads/50/15/501547A3-F270-5B22-5602-07387CA8D57C/Title_HPS_L308_3200x1040_-632x396.jpg"
     },
     "The Zero Line: Inside Russia’s War": {
       "poster": "https://image.tmdb.org/t/p/original/85ABx0kPldbad3TQUbdEUUe50GD.jpg",
